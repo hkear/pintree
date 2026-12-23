@@ -1,5 +1,8 @@
 # Pintree
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
+
 [English](README.md) | [中文](README.zh.md)
 
 Pintree is an open-source project that aims to convert browser bookmarks into a navigation website. With just a few simple steps, you can transform your bookmarks into a beautiful and user-friendly navigation page.
@@ -71,3 +74,6 @@ If you have any questions or suggestions, please contact us through the followin
 - Email: viggo.zw@gmail.com
 
 Thank you for using and supporting Pintree!
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
